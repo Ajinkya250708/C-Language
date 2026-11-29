@@ -1,8 +1,11 @@
 #include <stdio.h>
 int main(){
-    char a="1";
-    int b=(int) a;
-    printf("%d",b);
-
+    int age=18;
+    if (age>=18){
+        printf("Eligible to vote");
+    }
+    else{
+        printf("Kids can't vote");
+    }
     return 0;
 }
