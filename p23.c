@@ -1,9 +1,11 @@
 #include<stdio.h>
-void hey(){
-        printf("Hellooo!\n");
-    }
+void hey();
+
 int main(){
     hey();
     hey();
     return 0;
 }
+void hey(){
+        printf("Hellooo!\n");
+    }
